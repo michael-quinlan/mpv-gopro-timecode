@@ -1,0 +1,6 @@
+gopro-timecode.lua is licensed under the GNU General Public License v2.0
+or later (see LICENSE.GPL) and the GNU Lesser General Public License v2.1
+or later (see LICENSE.LGPL).
+
+Dual-licensing matches the mpv project's own license structure, since this
+script is designed to run inside mpv as a Lua plugin.
